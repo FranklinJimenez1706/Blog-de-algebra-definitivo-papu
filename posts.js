@@ -27,6 +27,37 @@ const publicaciones = [
     fecha: "2026-10-22",
     resumen: "ecuaciones de primer grado y sus metodos."
   },
+   
+  {
+    id: "05pn",
+    titulo: "Matrices",
+    archivo: "entradas/matrices.js",
+    fecha: "2026-11-30",
+    resumen: "matrices y sus operaciones."
+  },
+  {
+    id: "06pn",
+    titulo: "Determinantes, cofactores y Sarrus",
+    archivo: "entradas/determinantesymas.js",
+    fecha: "2026-12-4",
+    resumen: "determinantes y sus métodos de cálculo."
+  },
+  
+  {
+    id: "07pn",
+    titulo: "Gauss y Gauss-Jordan",
+    archivo: "entradas/GaussyJordan.js",
+    fecha: "2026-12-4",
+    resumen: "métodos de resolución de sistemas de ecuaciones lineales."
+  },
+  
+  {
+    id: "08pn",
+    titulo: "Inversas, Cramer y cuadráticas",
+    archivo: "entradas/InversasyCrammer.js",
+    fecha: "2026-12-7",
+    resumen: "métodos de resolución de sistemas de ecuaciones lineales."
+  },
   
 
 ];
